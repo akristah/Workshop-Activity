@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane
+        stylesheets="@../css/style.css"
+        xmlns="http://javafx.com/javafx/17.0.12"
+        xmlns:fx="http://javafx.com/fxml/1"
+        fx:controller="com.orderms.controllers.OrdersController">
+
+    <!-- TOP BAR -->
+    <top>
+
+        <HBox spacing="10">
+
+            <Button
+                    onAction="#back"
+                    text="Dashboard" />
+
+            <TextField
+                    fx:id="search"
+                    promptText="Search customer"
+                    onAction="#searchOrders" />
+
+            <Button
+                    onAction="#searchOrders"
+                    text="Search" />
+
+            <Button
+                    onAction="#add"
+                    text="Add Order" />
+
+            <Button
+                    onAction="#edit"
+                    text="Edit" />
+
+            <Button
+                    onAction="#delete"
+                    text="Delete" />
+
+        </HBox>
+
+    </top>
+
+    <!-- TABLE -->
+    <center>
+
+        <TableView
+                fx:id="table"
+                prefHeight="400.0"
+                prefWidth="76.0">
+
+            <columns>
+
+                <TableColumn
+                        fx:id="colId"
+                        text="ID" />
+
+                <TableColumn
+                        fx:id="colCustomer"
+                        text="Customer" />
+
+                <TableColumn
+                        fx:id="colQty"
+                        text="Qty" />
+
+                <TableColumn
+                        fx:id="colPrice"
+                        text="Price" />
+
+                <TableColumn
+                        fx:id="colStatus"
+                        prefWidth="100.0"
+                        text="Status" />
+
+                <TableColumn
+                        fx:id="colProduct"
+                        text="Product" />
+
+            </columns>
+
+        </TableView>
+
+    </center>
+
+</BorderPane>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox
+
+        xmlns="http://javafx.com/javafx"
+
+        xmlns:fx="http://javafx.com/fxml"
+
+        fx:controller=
+                "com.orderms.controllers.LoginController"
+
+        stylesheets=
+                "@../css/style.css"
+
+        alignment="CENTER"
+
+        spacing="20">
+
+    <Label
+
+            text="Order Management"
+
+            styleClass="title"/>
+
+    <TextField
+
+            fx:id="username"
+
+            promptText="Username"
+
+            maxWidth="300"/>
+
+    <PasswordField
+
+            fx:id="password"
+
+            promptText="Password"
+
+            maxWidth="300"/>
+
+    <Button
+
+            text="LOGIN"
+
+            prefWidth="300"
+
+            onAction="#login"/>
+
+</VBox>

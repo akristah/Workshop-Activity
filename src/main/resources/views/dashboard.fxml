@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane stylesheets="@../css/style.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.orderms.controllers.DashboardController">
+
+    <left>
+
+        <VBox styleClass="sidebar">
+
+            <Label graphicTextGap="5.0" prefHeight="32.0" prefWidth="255.0" styleClass="logo" text="ORDER" />
+
+            <Button onAction="#openOrders" styleClass="side-btn" text="Orders">
+            <font>
+               <Font name="Berlin Sans FB Demi Bold" size="18.0" />
+            </font></Button>
+
+            <Pane VBox.vgrow="ALWAYS" />
+
+            <Button onAction="#logout" styleClass="logout" text="Logout" />
+
+        </VBox>
+
+    </left>
+
+    <center>
+
+        <VBox styleClass="content">
+
+            <Label fx:id="welcome" styleClass="title" />
+
+            <HBox spacing="20">
+
+                <VBox styleClass="card">
+
+                    <Label styleClass="card-title" text="Orders" />
+
+                    <Label styleClass="card-value" text="23" />
+
+                </VBox>
+
+                <VBox styleClass="card">
+
+                    <Label styleClass="card-title" text="Pending" />
+
+                    <Label styleClass="card-value" text="8" />
+
+                </VBox>
+
+                <VBox styleClass="card">
+
+                    <Label styleClass="card-title" text="Admins" />
+
+                    <Label styleClass="card-value" text="1" />
+
+                </VBox>
+
+            </HBox>
+
+        </VBox>
+
+    </center>
+
+</BorderPane>
